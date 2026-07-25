@@ -88,33 +88,12 @@
 
 ###
 
-<div align="center">
-  <h4>MLOps</h4>
-  <img src="https://cdn.simpleicons.org/langchain/1C3C3C" alt="langchain" width="40" height="40"/>
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/ollama" alt="ollama" width="40" height="40"/>
-</div>
-
-###
-
-<div align="center">
-  <h4>Others</h4>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/ubuntu/E95420" height="40" alt="ubuntu logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="40" alt="firebase logo"  />
-</div>
-
-###
-
 <h2 align="center"></h2>
 
 ###
 
 <div align="center">
     <img align=center src="https://github-readme-streak-stats.herokuapp.com?user=Arjuna-Ragil&theme=react&date_format=j%20M%5B%20Y%5D" alt="Arjuna-Ragil">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Arjuna-Ragil&radius=16&theme=react&area=true&order=5&hide_border=true&custom_title=My%20Contribution%20Graph" height="300" alt="activity-graph graph"  />
 </div>
 
 ###
@@ -125,6 +104,4 @@
 
 ###
 
-<h2 align="center">Some of My Best Project 👇</h2>
-
-###
+<h3 align="center">Some of My Best Project 👇</h3>
