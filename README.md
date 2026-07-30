@@ -1,4 +1,4 @@
-<h1 align="center">Helloo, I'm Juna 👋</h1>
+<h1 align="center">Helloo, I'm Juna :)</h1>
 <div align="center">
   <img height="200" src="https://media1.tenor.com/m/kkSR7zQfUQgAAAAC/kyaru-priconne.gif"  />
 </div>
@@ -47,4 +47,4 @@
 
 ###
 
-<h3 align="center">Some of My Best Project 👇</h3>
+<h3 align="center">↓↓ Some of My Best Project ↓↓</h3>
