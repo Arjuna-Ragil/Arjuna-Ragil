@@ -1,20 +1,5 @@
 <h1 align="center">Helloo, I'm Juna :)</h1>
-<div align="center">
-  <img height="200" src="https://media1.tenor.com/m/kkSR7zQfUQgAAAAC/kyaru-priconne.gif"  />
-</div>
-<h3 align="center">Turning coffee into code, one commit at a time | Building with Go & React</h3>
-
-###
-
-<div align="center">
-  <a href="https://github.com/Arjuna-Ragil/Arjuna-Ragil/raw/main/UI/public/document/Portfolio.pdf">
-    <img src="https://img.shields.io/badge/Portfolio-4688b0?style=for-the-badge" alt="Portfolio" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/Arjuna-Ragil/Arjuna-Ragil/raw/main/UI/public/document/CV.pdf">
-    <img src="https://img.shields.io/badge/CV-4688b0?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume" />
-  </a>
-</div>
+<h3 align="center">Turning coffee into code, one commit at a time</h3>
 
 ###
 
